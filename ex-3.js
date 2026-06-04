@@ -13,7 +13,7 @@ const employee = {
   },
 };
 
-console.log("Employee Name: " + employees.name);
+console.log("Employee Name: " + employee.name);
 console.log("Employee Age: " + employee.age);
 console.log(
   "Employee Address: " +
@@ -21,9 +21,15 @@ console.log(
     ", " +
     employee.address.city +
     ", " +
-    employee.address.state +
+    employee.address.states +
     ", " +
     employee.address.country +
     " " +
-    employee.adress.postalCode
+    employee.address.postalCode
 );
+
+/* สิ่งที่ผิดมีอยู่ 3 line คือ
+1. line ที่ 16 -> ส่วน employee.name ที่มีเติม s ต่อท้าย
+2. line ที่ 24 -> ส่วน .states ที่ไม่ได้เติม s ต่อท้าย
+3. line ที่ 28 -> ส่วน .address ที่ไม่ได้เติมตัว d อีกตัวเข้าไป
+*/
